@@ -3,7 +3,7 @@
 using namespace std;    
 
 // Paste the file name here 
-string fname = "1004. Max Consecutive Ones III";
+string fname = "Google | Onsite 1 | DSA";
 int main(){
     string converted_file_name  = "";
     for(auto ele: fname){
