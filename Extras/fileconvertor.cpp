@@ -3,7 +3,7 @@
 using namespace std;    
 
 // Paste the file name here 
-string fname = "Majority Element-I";
+string fname = "Kadane's Algorithm";
 int main(){
     string converted_file_name  = "";
     for(auto ele: fname){
