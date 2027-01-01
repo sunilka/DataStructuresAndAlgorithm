@@ -3,7 +3,7 @@
 using namespace std;    
 
 // Paste the file name here 
-string fname = "Google | Onsite 1 | DSA";
+string fname = "Majority Element-I";
 int main(){
     string converted_file_name  = "";
     for(auto ele: fname){
